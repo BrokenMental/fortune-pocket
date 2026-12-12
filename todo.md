@@ -5,3 +5,5 @@
 ## 상세 작업 기록
 
 [2026-11-12](todo_logs/todo_log_2026-11-12.md) · [2026-11-03](todo_logs/todo_log_2026-11-03.md)
+
+[2026-12-13 공통 지침과 TODO 점검](todo_logs/todo_log_2026-12-13.md#project-guidance-review)
