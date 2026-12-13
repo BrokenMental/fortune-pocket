@@ -1,14 +1,18 @@
 # 운세 한 조각 (가칭)
 
-500원·1,000원으로 궁합, 선물용 사주 카드, 자기 탐색 콘텐츠를 구매하는 모바일 중심 웹서비스.
+궁합·선물용 사주 카드·자기 탐색 콘텐츠를 500원 또는 1,000원에 제공하려는 모바일 웹서비스입니다.
 
 - 상태: 설계·로컬 계산/콘텐츠 검증 단계. 서비스 구현·배포·결제 계약은 진행하지 않음.
 - 작성일: 2026-11-02
 - 프로젝트명: `fortune-pocket` (브랜드·상표·도메인은 미확인)
 
-![두 사람의 생일 → 원국 계산 → 궁합 카드 3장](docs/readme/flow.svg)
+<p align="center">
+  <a href="docs/readme/calculation.png"><img src="docs/readme/calculation.png" width="250" alt="두 입력의 계산 결과"></a>
+  <a href="docs/readme/match-cards.png"><img src="docs/readme/match-cards.png" width="250" alt="MATCH_MINI 궁합 카드와 질문"></a>
+  <a href="docs/readme/readiness.png"><img src="docs/readme/readiness.png" width="250" alt="외부 평가 준비 상태"></a>
+</p>
 
-한국 출생·2000년 입력 두 건을 사용하는 MATCH_MINI 검증 흐름입니다. 실제 상품 화면과 결제는 아직 구현 전입니다.
+한국 출생 2000년생 예시 두 건의 계산값, MATCH_MINI 궁합 카드와 질문, API 평가 준비 상태입니다. 로컬 도구의 JSON 출력을 브라우저에 표시했습니다.
 
 - 전체 설계: [docs/DESIGN.md](docs/DESIGN.md)
 - 실제 입력 계산→상품 문안 예시: [docs/CALCULATED_PRODUCT.md](docs/CALCULATED_PRODUCT.md)
