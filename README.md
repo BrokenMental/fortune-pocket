@@ -5,6 +5,11 @@
 - 상태: 설계·로컬 계산/콘텐츠 검증 단계. 서비스 구현·배포·결제 계약은 진행하지 않음.
 - 작성일: 2026-11-02
 - 프로젝트명: `fortune-pocket` (브랜드·상표·도메인은 미확인)
+
+![두 사람의 생일 → 원국 계산 → 궁합 카드 3장](docs/readme/flow.svg)
+
+한국 출생·2000년 입력 두 건을 사용하는 MATCH_MINI 검증 흐름입니다. 실제 상품 화면과 결제는 아직 구현 전입니다.
+
 - 전체 설계: [docs/DESIGN.md](docs/DESIGN.md)
 - 실제 입력 계산→상품 문안 예시: [docs/CALCULATED_PRODUCT.md](docs/CALCULATED_PRODUCT.md)
 - 전통 분류·자기 탐색 해석: [docs/TRADITIONAL_INTERPRETATION.md](docs/TRADITIONAL_INTERPRETATION.md)
