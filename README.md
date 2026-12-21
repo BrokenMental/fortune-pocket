@@ -40,7 +40,7 @@
 - 성인 연도 검증·과거 시간대 정책: [docs/HISTORICAL_TIME_POLICY.md](docs/HISTORICAL_TIME_POLICY.md)
 - 자료 이용 조건·시주 정책 검증: [docs/DATA_RIGHTS_AND_HOUR_POLICY.md](docs/DATA_RIGHTS_AND_HOUR_POLICY.md)
 - 프로젝트 공통 작업 지침: [AGENTS.md](AGENTS.md)
-- Codex 작업 방식: [codex.md](codex.md)
+- 프로젝트 작업 방식: [PROJECT_GUIDE.md](PROJECT_GUIDE.md)
 - 최신 작업 기록: [todo.md](todo.md)
 
 핵심 원칙: 콘텐츠별 500원/1,000원 직접 결제, 구매한 결과 재열람 무료, 구독·충전 강제 없음. 전통적 해석을 활용한 재미와 자기 탐색 서비스이며 예측 정확도를 상품 가치로 주장하지 않는다.

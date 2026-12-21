@@ -1,6 +1,6 @@
-# fortune-pocket Codex 작업 방식
+# fortune-pocket 프로젝트 가이드
 
-프로젝트 공통 규칙은 [AGENTS.md](AGENTS.md)를 따릅니다. 이 문서는 Codex의 수정·실행·보고 방식을 보완합니다.
+프로젝트 공통 규칙은 [AGENTS.md](AGENTS.md)를 따릅니다. 이 문서는 에이전트의 수정·실행·보고 방식을 보완합니다.
 
 ## 기본 원칙
 
