@@ -14,7 +14,7 @@
 
 한국 출생 2000년생 예시 두 건의 계산값, MATCH_MINI 궁합 카드와 질문, API 평가 준비 상태입니다. 로컬 도구의 JSON 출력을 브라우저에 표시했습니다.
 
-- 전체 설계: [docs/DESIGN.md](docs/DESIGN.md)
+- 전체 설계: [docs/PROJECT_DESIGN.md](docs/PROJECT_DESIGN.md)
 - 실제 입력 계산→상품 문안 예시: [docs/CALCULATED_PRODUCT.md](docs/CALCULATED_PRODUCT.md)
 - 전통 분류·자기 탐색 해석: [docs/TRADITIONAL_INTERPRETATION.md](docs/TRADITIONAL_INTERPRETATION.md)
 - 공통 검증·API 준비 점검: [docs/PROJECT_CHECKS.md](docs/PROJECT_CHECKS.md)

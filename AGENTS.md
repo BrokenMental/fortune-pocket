@@ -23,7 +23,7 @@
 - 프로젝트명: `fortune-pocket`. 서비스명 **운세 한 조각**은 가칭입니다.
 - 현재는 설계·로컬 계산·콘텐츠 검증 단계입니다. Git 저장소와 `origin`이 구성되어 있으며 기본 브랜치는 `main`입니다. `tools/calculation`과 `tools/content`의 검증 코드는 루트 `npm run check`, API 준비 상태의 읽기 전용 점검은 `npm run readiness`로 확인합니다. 서비스 구현·배포·결제 계약 상태는 [README](README.md) 및 실제 저장소 파일을 확인합니다.
 - [README.md](README.md): 프로젝트 개요와 현재 상태.
-- [docs/DESIGN.md](docs/DESIGN.md): 상품·가격·화면·계산·결제·개인정보 설계. 사용자 확정 방향과 제안 기본값을 구분합니다.
+- [docs/PROJECT_DESIGN.md](docs/PROJECT_DESIGN.md): 상품·가격·화면·계산·결제·개인정보 설계. 사용자 확정 방향과 제안 기본값을 구분합니다.
 - [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md): 구현 순서와 완료 기준, 필수 실패 시나리오.
 - [todo.md](todo.md): 현재 상태와 다음 작업. 장기 계획은 구현 계획 문서에서 관리합니다.
 - TypeScript 모바일 웹, 서버 API, PostgreSQL, 비동기 워커는 제안 구조입니다. Next.js, PG, AI 모델, 달력 엔진, 호스팅은 확정된 것으로 취급하지 않습니다.
@@ -80,7 +80,7 @@
 
 - `AGENTS.md`와 `PROJECT_GUIDE.md`에는 지속적으로 적용할 규칙을 두고, 일별 완료 내역을 누적하지 않습니다.
 - `todo.md`에는 현재 상태와 다음 작업을 두고 작업과 검증은 `todo_logs/todo_log_YYYY-MM-DD.md`에 기록합니다.
-- 제품 결정은 `docs/DESIGN.md`, 구현 순서와 완료 기준은 `docs/IMPLEMENTATION_PLAN.md`, 현재 상태와 문서 안내는 `README.md`에 반영합니다.
+- 제품 결정은 `docs/PROJECT_DESIGN.md`, 구현 순서와 완료 기준은 `docs/IMPLEMENTATION_PLAN.md`, 현재 상태와 문서 안내는 `README.md`에 반영합니다.
 
 ## 원격 동기화 실패 처리
 

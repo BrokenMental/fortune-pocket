@@ -1,5 +1,7 @@
 # fortune-pocket 프로젝트 가이드
 
+상품과 가격, 결제 흐름의 확정 사항과 제안은 [제품 설계서](docs/PROJECT_DESIGN.md)에서 확인합니다. 구현 순서는 [구현 계획](docs/IMPLEMENTATION_PLAN.md)을 따릅니다.
+
 프로젝트 공통 규칙은 [AGENTS.md](AGENTS.md)를 따릅니다. 이 문서는 에이전트의 수정·실행·보고 방식을 보완합니다.
 
 ## 기본 원칙
