@@ -19,6 +19,8 @@
 
 - 실제 API·결제·배포는 보류 상태다. 다음 구현 순서는 [구현 계획](docs/IMPLEMENTATION_PLAN.md)을 따른다.
 
+- [ ] **사전 검토 · 모바일 결과 카드** — 결과 화면 연결 시 [접근성](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#조작과-배포-참고-자료)과 [Easings](https://github.com/BrokenMental/dev-root-base/blob/29a0c31ec88c0cc62e22c02c614a31eba300554a/dev-knowledge-base/production-tools.md#화면-디자인과-입력-반응-참고-자료)를 참고해 긴 해석이 있는 카드를 큰 글자와 동작 줄이기 상태에서 비교한다. 전환 중에도 계산 근거와 결과가 잘리지 않고 공유용 카드에 입력한 생년월일이 노출되지 않는지 가상 입력으로 본다. 결제·외부 API 보류는 유지한다. [검토 기록](todo_logs/todo_log_2027-01-02.md#개발-도구-사전-검토-항목-추가)
+
 ## 상세 작업 기록
 
 [README 화면 모음과 문서 정리](todo_logs/todo_log_2026-12-14.md#readme-gallery)
